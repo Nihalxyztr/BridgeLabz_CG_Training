@@ -32,8 +32,8 @@ public class QuadraticRoot {
 
     if(a==0){
         System.out.print("No real root");
-        return ;
     }
+    else{
     double D=(double)b*b -4.0*a*c;
     if(D>0){
         double root1=(-b + Math.sqrt(D))/(2*a);
@@ -49,7 +49,7 @@ public class QuadraticRoot {
     }
     else{
         System.out.printf("Discriminant : %.2f | Nature : No real Roots%n",D);
-    }
+    }}
     sc.close();
 }
 }
