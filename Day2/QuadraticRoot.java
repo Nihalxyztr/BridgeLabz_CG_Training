@@ -50,5 +50,6 @@ public class QuadraticRoot {
     else{
         System.out.printf("Discriminant : %.2f | Nature : No real Roots%n",D);
     }
+    sc.close();
 }
 }
