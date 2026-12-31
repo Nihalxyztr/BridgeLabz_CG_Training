@@ -25,6 +25,15 @@ Rotated 90 Clockwise:
 [7, 4, 1]
 [8, 5, 2]
 [9, 6, 3]
+
+public class A17_L2_RotateGrid90 {   
+  public static void main(String[] args) {     
+      int[][] g = { {1,2,3}, {4,5,6}, {7,8,9} };    
+      for (int r = 0; r < 3; r++) for (int c = r + 1; c < 3; c++) 
+      { int t = g[r][c]; g[r][c] = g[c][r]; g[c][r] = t; }
+       for (int r = 0; r < 3; r++) { int t = g[r][0]; g[r][0] = g[r][2]; g[r][2] = t; }
+        System.out.println("Rotated 90 Clockwise:"); 
+    for (int r = 0; r < 3; r++) System.out.printf("[%d, %d, %d]%n", g[r][0], g[r][1], g[r][2]); } }
  */
 public class GridRotation {
 public static void main(String[] args) {

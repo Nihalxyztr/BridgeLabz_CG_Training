@@ -23,6 +23,17 @@ Sample Output
 
 
 Saddle Point: 15 at (Row 3, Col 1)
+   public static void main(String[] args) {
+        int[][] g = { {3,7,8}, {9,11,13}, {15,16,17} };
+        for (int r = 0; r < 3; r++) {
+            int minC = 0;
+             for (int c = 1; c < 3; c++) if (g[r][c] < g[r][minC]) minC = c;
+            int val = g[r][minC]; boolean colMax = true;
+            for (int rr = 0; rr < 3; rr++) if (g[rr][minC] > val) { colMax = false; break; }
+            if (colMax) { System.out.printf("Saddle Point: %d at (Row %d, Col %d)%n", val, r + 1, minC + 1); return; }
+        }
+        System.out.println("No Saddle Point");
+    }
  */
 public class SaddlePointLookOut {
 

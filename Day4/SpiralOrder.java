@@ -59,6 +59,7 @@ public static void main(String[] args) {
             System.out.print(grid[i][left] + " ");
         }
         left++;}
+        sc.close();
     }
 }
     
